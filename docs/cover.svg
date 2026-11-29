@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Bench Fit</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#1d2641" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#c0acff" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#f1ecfd" letter-spacing="3">SENSORS  /  CALIBRATION</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#f1ecfd" letter-spacing="-2">Bench Fit</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#f1ecfd" letter-spacing="2">PYTHON</text>
+<g transform="translate(752 0)"><path d="M39 24V222H379" fill="none" stroke="#f1ecfd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/><path d="M48 208L370 39" fill="none" stroke="#c0acff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><circle cx="60" cy="205" r="8" fill="#f1ecfd" opacity="1"/><circle cx="89" cy="166" r="8" fill="#f1ecfd" opacity="1"/><circle cx="118" cy="187" r="8" fill="#f1ecfd" opacity="1"/><circle cx="147" cy="158" r="8" fill="#f1ecfd" opacity="1"/><circle cx="176" cy="163" r="8" fill="#f1ecfd" opacity="1"/><circle cx="205" cy="117" r="8" fill="#f1ecfd" opacity="1"/><circle cx="234" cy="98" r="8" fill="#f1ecfd" opacity="1"/><circle cx="263" cy="110" r="8" fill="#f1ecfd" opacity="1"/><circle cx="292" cy="92" r="8" fill="#f1ecfd" opacity="1"/><circle cx="321" cy="57" r="8" fill="#f1ecfd" opacity="1"/><circle cx="350" cy="60" r="8" fill="#f1ecfd" opacity="1"/></g>
+</g></svg>

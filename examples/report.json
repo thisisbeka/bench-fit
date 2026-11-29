@@ -1,0 +1,140 @@
+{
+  "ols": {
+    "slope": 0.031363068181818186,
+    "offset": -12.339772727272738
+  },
+  "theil_sen": {
+    "slope": 0.031246875000000004,
+    "offset": -12.477750000000004
+  },
+  "r_squared": 0.9985683145806042,
+  "rmse": 1.2017203921155915,
+  "residual_std": 1.3285518811887276,
+  "slope_se": 0.0003958514114329083,
+  "robust_scale": 0.07709519999999413,
+  "threshold": 3.5,
+  "rows": [
+    {
+      "sample": 1,
+      "raw": 400.0,
+      "reference": 0.05,
+      "estimate": 0.20545454545453623,
+      "residual": -0.15545454545453624,
+      "robust_residual": 0.02900000000000276,
+      "leverage": 0.3181818181818182,
+      "flagged": false
+    },
+    {
+      "sample": 2,
+      "raw": 720.0,
+      "reference": 10.02,
+      "estimate": 10.241636363636356,
+      "residual": -0.22163636363635675,
+      "robust_residual": 0.0,
+      "leverage": 0.23636363636363636,
+      "flagged": false
+    },
+    {
+      "sample": 3,
+      "raw": 1040.0,
+      "reference": 19.96,
+      "estimate": 20.277818181818176,
+      "residual": -0.31781818181817556,
+      "robust_residual": -0.05900000000000105,
+      "leverage": 0.17272727272727273,
+      "flagged": false
+    },
+    {
+      "sample": 4,
+      "raw": 1360.0,
+      "reference": 30.07,
+      "estimate": 30.313999999999993,
+      "residual": -0.24399999999999267,
+      "robust_residual": 0.05199999999999605,
+      "leverage": 0.12727272727272726,
+      "flagged": false
+    },
+    {
+      "sample": 5,
+      "raw": 1680.0,
+      "reference": 39.9,
+      "estimate": 40.35018181818182,
+      "residual": -0.450181818181818,
+      "robust_residual": -0.11699999999999733,
+      "leverage": 0.1,
+      "flagged": false
+    },
+    {
+      "sample": 6,
+      "raw": 2000.0,
+      "reference": 50.08,
+      "estimate": 50.38636363636363,
+      "residual": -0.30636363636363484,
+      "robust_residual": 0.06399999999999295,
+      "leverage": 0.09090909090909091,
+      "flagged": false
+    },
+    {
+      "sample": 7,
+      "raw": 2320.0,
+      "reference": 64.2,
+      "estimate": 60.42254545454545,
+      "residual": 3.777454545454553,
+      "robust_residual": 4.184999999999988,
+      "leverage": 0.1,
+      "flagged": true
+    },
+    {
+      "sample": 8,
+      "raw": 2640.0,
+      "reference": 69.94,
+      "estimate": 70.45872727272729,
+      "residual": -0.5187272727272898,
+      "robust_residual": -0.07400000000001228,
+      "leverage": 0.12727272727272726,
+      "flagged": false
+    },
+    {
+      "sample": 9,
+      "raw": 2960.0,
+      "reference": 80.01,
+      "estimate": 80.49490909090909,
+      "residual": -0.48490909090908474,
+      "robust_residual": -0.0030000000000001137,
+      "leverage": 0.17272727272727273,
+      "flagged": false
+    },
+    {
+      "sample": 10,
+      "raw": 3280.0,
+      "reference": 89.98,
+      "estimate": 90.53109090909092,
+      "residual": -0.5510909090909166,
+      "robust_residual": -0.03200000000001069,
+      "leverage": 0.23636363636363636,
+      "flagged": false
+    },
+    {
+      "sample": 11,
+      "raw": 3600.0,
+      "reference": 100.04,
+      "estimate": 100.56727272727272,
+      "residual": -0.5272727272727167,
+      "robust_residual": 0.028999999999996362,
+      "leverage": 0.3181818181818182,
+      "flagged": false
+    }
+  ],
+  "estimates": [
+    {
+      "raw": 1520.0,
+      "value": 35.33209090909091,
+      "extrapolated": false
+    },
+    {
+      "raw": 3800.0,
+      "value": 106.83988636363637,
+      "extrapolated": true
+    }
+  ]
+}
